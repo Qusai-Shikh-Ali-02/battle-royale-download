@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Battle Royale</title>
+<meta name="description" content="Battle Royale für Windows: Launcher laden, installieren, spielen.">
+<style>
+  :root { color-scheme: dark; --dark: #121417; --soft: #aab0b8; --accent: #ed8c21; --line: #2b2f35; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--dark); color: #fff; font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  header { min-height: 78vh; display: flex; align-items: flex-end; padding: 0 6vw 9vh;
+           background: linear-gradient(to top, var(--dark), rgba(18,20,23,.15) 70%), url(bild.jpg) center/cover; }
+  h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1; margin: 0 0 1rem; }
+  header p { max-width: 34rem; margin: 0 0 2rem; font-size: 1.15rem; }
+  .get { display: inline-block; background: var(--accent); color: #111; font-weight: 600; font-size: 1.2rem;
+         padding: .9rem 2rem; border-radius: 4px; text-decoration: none; }
+  .get:hover, .get:focus-visible { background: #ffa53f; }
+  .get + span { display: block; margin-top: .7rem; color: var(--soft); font-size: .95rem; }
+  main { max-width: 75rem; padding: 3rem 6vw 5rem; display: grid; gap: 3rem 4rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+  h2 { font-size: 1.35rem; margin: 0 0 .8rem; }
+  ol { margin: 0; padding-left: 1.3rem; }
+  li { margin-bottom: .6rem; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1.2rem; margin: 0; }
+  dt { color: var(--accent); }
+  dd { margin: 0; }
+  footer { padding: 0 6vw 3rem; color: var(--soft); }
+  .wide { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 2rem; color: var(--soft); }
+  .wide a { color: var(--accent); }
+  .wide h2 { color: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Battle Royale</h1>
+    <p>Aus dem Flugzeug springen, Ausrüstung suchen, Autos fahren und als Letzter übrig bleiben. Allein oder im Squad mit bis zu vier Leuten.</p>
+    <!-- Dieselbe Adresse steht in launcher/Einstellungen.cs -->
+    <a class="get" href="https://github.com/Qusai-Shikh-Ali-02/battle-royale-download/releases/latest/download/BattleRoyaleLauncher.exe">Launcher herunterladen</a>
+    <span>Für Windows 10 und 11, kostenlose Testversion</span>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>So geht es</h2>
+    <ol>
+      <li>Launcher herunterladen und öffnen.</li>
+      <li>Auf „Installieren“ klicken und kurz warten.</li>
+      <li>Die Server-Adresse eintragen, die du von uns bekommst, falls das Feld leer ist.</li>
+      <li>Auf „Spielen“ klicken.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Wichtige Tasten</h2>
+    <dl>
+      <dt>W A S D</dt><dd>laufen und fahren</dd>
+      <dt>F</dt><dd>aufheben</dd>
+      <dt>E</dt><dd>ein- und aussteigen</dd>
+      <dt>Tab</dt><dd>Tasche</dd>
+      <dt>M</dt><dd>Karte</dd>
+      <dt>Leertaste</dt><dd>springen, klettern, Fallschirm</dd>
+    </dl>
+  </section>
+  <section class="wide">
+    <h2>Windows zeigt eine Warnung?</h2>
+    <p>Der Launcher ist neu und noch nicht mit einem bezahlten Zertifikat unterschrieben. Deshalb kann Windows ihn als unbekannt melden. Lade ihn nur von dieser Seite. Bist du unsicher, frag vorher bei uns nach.</p>
+    <p>Der Launcher braucht keine Admin-Rechte. Das Spiel liegt nur in deinem Benutzerordner, und du kannst es im Launcher wieder löschen.</p>
+    <p><a href="Lizenzen.txt">Autos, Klänge und Technik von anderen</a></p>
+  </section>
+</main>
+<footer>Ein Spiel von D7POL</footer>
+</body>
+</html>

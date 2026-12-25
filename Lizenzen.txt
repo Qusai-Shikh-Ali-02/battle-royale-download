@@ -1,0 +1,40 @@
+﻿Fremde Inhalte in diesem Spiel
+==============================
+
+Automodelle: "Generic passenger car pack" von Comrade1280, CC BY 4.0, bearbeitet
+https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5
+https://creativecommons.org/licenses/by/4.0/
+
+Klang: "Car Engine Loop" von qubodup, CC BY 3.0, bearbeitet
+https://opengameart.org/content/car-engine-loop-96khz-4s
+Klang: "Car Tire Squeal Skid Loop" von Tom Haigh (audible-edge), CC BY 3.0, bearbeitet
+https://opengameart.org/content/car-tire-squeal-skid-loop
+https://creativecommons.org/licenses/by/3.0/
+
+Weitere Klänge und Bewegungen (CC0), danke an: Fantozzi, Independent.nu, Kenney, rubberduck,
+looneybits, pauliuw, domasx2, Ylmir, SketchMan3, TinyWorlds und Quaternius
+
+Netzwerk: Fish-Networking von FirstGearGames, https://github.com/FirstGearGames/FishNet
+
+Spielfigur und Bewegungen: Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT License
+Netzwerk: LiteNetLib, Copyright (c) Ruslan Pyrch, MIT License
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
