@@ -16,6 +16,9 @@ looneybits, pauliuw, domasx2, Ylmir, SketchMan3, TinyWorlds und Quaternius
 
 Netzwerk: Fish-Networking von FirstGearGames, https://github.com/FirstGearGames/FishNet
 
+Spielfiguren Schnauzer, Punk und Frau: "npc_casual_set_00" von Chepatack, Unity Asset Store,
+Standard Unity Asset Store EULA, bearbeitet. Alle Rechte bei Chepatack, nicht unter der MIT License.
+
 Spielfigur und Bewegungen: Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT License
 Netzwerk: LiteNetLib, Copyright (c) Ruslan Pyrch, MIT License
 
