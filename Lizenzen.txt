@@ -1,26 +1,26 @@
-﻿Fremde Inhalte in diesem Spiel
-==============================
+﻿Third-party content in this game
+================================
 
-Automodelle: "Generic passenger car pack" von Comrade1280, CC BY 4.0, bearbeitet
+Car models: "Generic passenger car pack" by Comrade1280, CC BY 4.0, modified
 https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5
 https://creativecommons.org/licenses/by/4.0/
 
-Klang: "Car Engine Loop" von qubodup, CC BY 3.0, bearbeitet
+Sound: "Car Engine Loop" by qubodup, CC BY 3.0, modified
 https://opengameart.org/content/car-engine-loop-96khz-4s
-Klang: "Car Tire Squeal Skid Loop" von Tom Haigh (audible-edge), CC BY 3.0, bearbeitet
+Sound: "Car Tire Squeal Skid Loop" by Tom Haigh (audible-edge), CC BY 3.0, modified
 https://opengameart.org/content/car-tire-squeal-skid-loop
 https://creativecommons.org/licenses/by/3.0/
 
-Weitere Klänge und Bewegungen (CC0), danke an: Fantozzi, Independent.nu, Kenney, rubberduck,
-looneybits, pauliuw, domasx2, Ylmir, SketchMan3, TinyWorlds und Quaternius
+More sounds and animations (CC0), thanks to: Fantozzi, Independent.nu, Kenney, rubberduck,
+looneybits, pauliuw, domasx2, Ylmir, SketchMan3, TinyWorlds and Quaternius
 
-Netzwerk: Fish-Networking von FirstGearGames, https://github.com/FirstGearGames/FishNet
+Networking: Fish-Networking by FirstGearGames, https://github.com/FirstGearGames/FishNet
 
-Spielfiguren Schnauzer, Punk und Frau: "npc_casual_set_00" von Chepatack, Unity Asset Store,
-Standard Unity Asset Store EULA, bearbeitet. Alle Rechte bei Chepatack, nicht unter der MIT License.
+Characters Moustache, Punk and Woman: "npc_casual_set_00" by Chepatack, Unity Asset Store,
+Standard Unity Asset Store EULA, modified. All rights belong to Chepatack, not covered by the MIT License.
 
-Spielfigur und Bewegungen: Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT License
-Netzwerk: LiteNetLib, Copyright (c) Ruslan Pyrch, MIT License
+Character and animations: Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT License
+Networking: LiteNetLib, Copyright (c) Ruslan Pyrch, MIT License
 
 MIT License
 
