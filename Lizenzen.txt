@@ -14,10 +14,27 @@ https://creativecommons.org/licenses/by/3.0/
 More sounds and animations (CC0), thanks to: Fantozzi, Independent.nu, Kenney, rubberduck,
 looneybits, pauliuw, domasx2, Ylmir, SketchMan3, TinyWorlds and Quaternius
 
+Sound Shotgun: "Free Weapon Sound Effects" by SoundLab1, Unity Asset Store,
+Standard Unity Asset Store EULA, modified. All rights belong to SoundLab1, not covered by the MIT License.
+
+Sounds helmet break and player death: recorded by a friend of the developer, used with permission.
+
+Sounds of the other guns and headshot: made with ElevenLabs (elevenlabs.io) on the free plan.
+Non-commercial use only: this game is a free test version. The sounds must be replaced before the game is ever sold.
+
 Networking: Fish-Networking by FirstGearGames, https://github.com/FirstGearGames/FishNet
 
 Characters Moustache, Punk and Woman: "npc_casual_set_00" by Chepatack, Unity Asset Store,
 Standard Unity Asset Store EULA, modified. All rights belong to Chepatack, not covered by the MIT License.
+
+Characters Athlete (man) and Athlete (woman): "Man Base Mesh" and "Woman Base Mesh" by Grab3D, CC0 1.0, modified.
+The base model and its images were generated with an AI (Meshy) and then edited by hand. Clothing and changes made for this game.
+https://grab3d.com/models/characters/man-base-character/
+https://grab3d.com/models/characters/woman-base-character/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Character Warrior: "Female Warrior Assassin" by RetroStyle Games, Unity Asset Store,
+Standard Unity Asset Store EULA, modified. All rights belong to RetroStyle Games, not covered by the MIT License.
 
 Character and animations: Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT License
 Networking: LiteNetLib, Copyright (c) Ruslan Pyrch, MIT License
